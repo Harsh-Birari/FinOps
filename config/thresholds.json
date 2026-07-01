@@ -1,0 +1,58 @@
+{
+  "EC2": {
+    "limit": 750.0,
+    "unit": "Hrs",
+    "warning_pct": 70.0,
+    "critical_pct": 90.0,
+    "description": "EC2 t2.micro/t3.micro compute hours"
+  },
+  "S3": {
+    "limit": 5.0,
+    "unit": "GB",
+    "warning_pct": 80.0,
+    "critical_pct": 95.0,
+    "description": "S3 Standard Storage size"
+  },
+  "Lambda": {
+    "limit": 1000000.0,
+    "unit": "Requests",
+    "warning_pct": 80.0,
+    "critical_pct": 90.0,
+    "description": "AWS Lambda requests count"
+  },
+  "CloudWatch": {
+    "limit": 10.0,
+    "unit": "GB",
+    "warning_pct": 75.0,
+    "critical_pct": 90.0,
+    "description": "CloudWatch Logs data ingestion"
+  },
+  "EBS": {
+    "limit": 30.0,
+    "unit": "GB-Mo",
+    "warning_pct": 80.0,
+    "critical_pct": 95.0,
+    "description": "Amazon EBS General Purpose SSD (gp2/gp3) storage"
+  },
+  "RDS": {
+    "limit": 750.0,
+    "unit": "Hrs",
+    "warning_pct": 70.0,
+    "critical_pct": 90.0,
+    "description": "RDS single-AZ db.t2.micro/db.t3.micro hours"
+  },
+  "DataTransfer": {
+    "limit": 100.0,
+    "unit": "GB",
+    "warning_pct": 80.0,
+    "critical_pct": 90.0,
+    "description": "Data Transfer Out to Internet"
+  },
+  "MonthlyEstimatedCost": {
+    "limit": 0.0,
+    "unit": "USD",
+    "warning_pct": 0.0,
+    "critical_pct": 0.0,
+    "description": "Alert if estimated bill is greater than zero"
+  }
+}

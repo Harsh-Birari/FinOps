@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  finops-fetcher:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: finops-fetcher
+    restart: unless-stopped
+    volumes:
+      - ./database:/app/database
+      - ./reports:/app/reports
+      - ./logs:/app/logs
+    env_file:
+      - .env
+    environment:
+      - DATABASE_PATH=database/finops.db
+      - AWS_MOCK_MODE=${AWS_MOCK_MODE:-True}
+
+  grafana:
+    image: grafana/grafana-oss:latest
+    container_name: finops-grafana
+    restart: unless-stopped
+    ports:
+      - "${GRAFANA_PORT:-3000}:3000"
+    environment:
+      - GF_INSTALL_PLUGINS=frser-sqlite-datasource
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_USERS_ALLOW_SIGN_UP=false
+      - GF_LOG_LEVEL=debug
+    volumes:
+      - grafana-storage:/var/lib/grafana
+      - ./database:/var/lib/grafana/database
+
+volumes:
+  grafana-storage:

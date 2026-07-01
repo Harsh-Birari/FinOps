@@ -1,0 +1,15 @@
+### SERVICE COST SUMMARY ###
+Service,Cost,Currency
+EC2,4.4544,USD
+EBS,0.2067,USD
+S3,0.0000,USD
+
+### FREE TIER USAGE SUMMARY ###
+Service,Usage Type,Usage Amount,Limit,Unit,Usage Percentage
+CloudWatch,CloudWatch Logs data ingestion,10.7000,10.00,GB,107.00%
+EBS,Amazon EBS General Purpose SSD (gp2/gp3) storage,32.0000,30.00,GB-Mo,106.67%
+S3,S3 Standard Storage size,4.9000,5.00,GB,98.00%
+DataTransfer,Data Transfer Out to Internet,85.0000,100.00,GB,85.00%
+EC2,EC2 t2.micro/t3.micro compute hours,48.0000,750.00,Hrs,6.40%
+RDS,RDS single-AZ db.t2.micro/db.t3.micro hours,24.0000,750.00,Hrs,3.20%
+Lambda,AWS Lambda requests count,22000.0000,1000000.00,Requests,2.20%
